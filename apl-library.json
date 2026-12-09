@@ -1,20 +1,20 @@
 {
-  "name": "nominal_streaming",
-  "package": "nominal-streaming",
-  "version": "1.0.0",
-  "title": "مكتبة nominal_streaming — مكتبة nominal_streaming للغة APL للغة APL",
-  "description": "مكتبة nominal_streaming للغة APL. كلمات عربية للغة APL تلف حزمة nominal_streaming.",
-  "entry": "nominal_streaming_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nominal-streaming"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nominal_streaming"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nominal_streaming"
+ "name": "nominal_streaming",
+ "package": "nominal-streaming",
+ "version": "1.0.0",
+ "title": "مكتبة nominal_streaming للغة APL",
+ "description": "مكتبة nominal_streaming للغة APL. كلمات عربية للغة APL تلف حزمة nominal_streaming.",
+ "entry": "nominal_streaming_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nominal-streaming"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nominal_streaming"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nominal_streaming"
 }
