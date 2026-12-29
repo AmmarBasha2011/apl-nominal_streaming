@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة nominal_streaming للغة APL
 
 مكتبة nominal_streaming للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nominal_streaming`.
